@@ -1,0 +1,38 @@
+{
+  "name": "confectionery",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Tomagotchi Telegram app for couples",
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "dev": "pnpm -r --parallel dev"
+  },
+  "keywords": [
+    "tomagotchi",
+    "telegram",
+    "webapp"
+  ],
+  "author": "Artiom Astashonak <artiomastashonak@gmail.com>",
+  "contributors": [
+    {
+      "name": "Artiom Astashonak",
+      "email": "artiomastashonak@gmail.com"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.30.1",
+  "dependencies": {
+    "typescript": "catalog:"
+  },
+  "devDependencies": {
+    "cf": "catalog:"
+  }
+}

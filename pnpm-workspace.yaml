@@ -1,0 +1,11 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+catalog:
+  cf: ^1.4.0
+  typescript: ^7.1.2
+  
+allowBuilds:
+  esbuild: true
+  workerd: true
