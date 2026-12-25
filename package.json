@@ -4,9 +4,12 @@
   "version": "0.1.0",
   "description": "Tomagotchi Telegram app for couples",
   "scripts": {
+    "prettier": "prettier --write --experimental-cli .",
+    "lint": "pnpm -r lint",
     "build": "pnpm -r build",
     "typecheck": "pnpm -r typecheck",
-    "dev": "pnpm -r --parallel dev"
+    "dev": "pnpm -r --parallel dev",
+    "deploy": "pnpm -r deploy"
   },
   "keywords": [
     "tomagotchi",
@@ -38,6 +41,8 @@
     "@cloudflare/vite-plugin": "catalog:",
     "@hono/cli": "catalog:",
     "cf": "catalog:",
+    "eslint": "catalog:",
+    "prettier": "catalog:",
     "vite": "catalog:"
   }
 }

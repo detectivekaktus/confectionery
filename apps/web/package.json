@@ -1,0 +1,45 @@
+{
+  "name": "@confectionery/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "run-p typecheck \"build-only {@}\" --",
+    "preview": "vite preview",
+    "build-only": "vite build",
+    "typecheck": "vue-tsc --build",
+    "lint": "run-s \"lint:*\"",
+    "lint:eslint": "eslint . --fix --cache",
+    "format": "prettier --write --experimental-cli src/",
+    "deploy": "pnpm build && cf deploy"
+  },
+  "dependencies": {
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "catalog:",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/tsconfig": "^0.9.1",
+    "cf": "catalog:",
+    "eslint": "catalog:",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-oxlint": "~1.97.0",
+    "eslint-plugin-vue": "~10.13.0",
+    "jiti": "^2.7.0",
+    "npm-run-all2": "^9.1.0",
+    "prettier": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vue-eslint-parser": "^10.5.1",
+    "vue-tsc": "^3.4.1"
+  },
+  "engines": {
+    "node": "^22.23.0 || ^24.22.0 || ^26.12.0"
+  }
+}

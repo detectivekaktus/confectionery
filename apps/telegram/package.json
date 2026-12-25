@@ -5,7 +5,9 @@
     "dev": "cf dev",
     "build": "cf build",
     "deploy": "cf deploy",
-    "typecheck": "cf workers types && tsc"
+    "typecheck": "cf workers types && tsc",
+    "lint": "eslint . --fix --cache",
+    "format": "prettier --write --experimental-cli src/"
   },
   "dependencies": {
     "hono": "catalog:",
@@ -16,6 +18,8 @@
     "@hono/cli": "catalog:",
     "cf": "catalog:",
     "typescript": "catalog:",
-    "vite": "catalog:"
+    "vite": "catalog:",
+    "eslint": "catalog:",
+    "prettier": "catalog:"
   }
 }
