@@ -1,0 +1,21 @@
+{
+  "name": "@confectionery/telegram",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "typecheck": "cf workers types && tsc"
+  },
+  "dependencies": {
+    "hono": "catalog:",
+    "grammy": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "catalog:",
+    "@hono/cli": "catalog:",
+    "cf": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
+  }
+}
