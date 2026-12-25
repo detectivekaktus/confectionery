@@ -28,7 +28,7 @@
     "cf": "catalog:",
     "eslint": "catalog:",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-oxlint": "~1.97.0",
+    "eslint-plugin-oxlint": "~1.99.0",
     "eslint-plugin-vue": "~10.13.0",
     "jiti": "^2.7.0",
     "npm-run-all2": "^9.1.0",
