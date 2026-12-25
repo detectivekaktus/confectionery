@@ -13,6 +13,11 @@ updates:
     schedule:
       interval: "cron"
       cronjob: "0 20 * * 5"
+    groups:
+      all-updates:
+        applies-to: version-updates
+        patterns:
+          - "*"
     commit-message:
       prefix: "chore(deps)"
     open-pull-requests-limit: 10
