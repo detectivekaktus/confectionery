@@ -10,15 +10,18 @@
     "format": "prettier --write --experimental-cli src/"
   },
   "dependencies": {
+    "dotenv": "catalog:",
+    "drizzle-orm": "1.0.0-rc.6",
     "hono": "catalog:"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "catalog:",
     "@hono/cli": "catalog:",
     "cf": "catalog:",
-    "typescript": "catalog:",
-    "vite": "catalog:",
+    "drizzle-kit": "1.0.0-rc.6",
     "eslint": "catalog:",
-    "prettier": "catalog:"
+    "prettier": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:"
   }
 }

@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "hono": "catalog:",
-    "grammy": "catalog:"
+    "grammy": "catalog:",
+    "dotenv": "catalog:"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "catalog:",
